@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="334" viewBox="0 0 860 334" role="img" aria-labelledby="title desc"><title id="title">Where the randomness enters each experiment</title><desc id="desc">The k-nearest-neighbor test pairs labels on fixed distances. The network test changes weights and training order on a fixed split.</desc>
+<rect x="0" y="0" width="860" height="334" rx="0" fill="#fafaf6" stroke="none"/>
+<path d="M26,68 L834,68" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="26" y="45" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="650" fill="#172d35" text-anchor="start">Where the randomness enters each experiment</text>
+<path d="M429,87 L429,309" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="28" y="101" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#08685f" text-anchor="start">LABEL PERTURBATION</text>
+<text x="452" y="101" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#08685f" text-anchor="start">TRAINING PERTURBATION</text>
+<text x="28" y="133" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="650" fill="#172d35" text-anchor="start">Same nearest images</text>
+<text x="452" y="133" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="650" fill="#172d35" text-anchor="start">Same train / validation split</text>
+<text x="28" y="177" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#46616a" text-anchor="start">Clean labels</text>
+<circle cx="164" cy="171" r="16" fill="#e1ebf7" stroke="none" stroke-width="1"/>
+<text x="164" y="177" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#28558a" text-anchor="middle">2</text>
+<circle cx="208" cy="171" r="16" fill="#e1ebf7" stroke="none" stroke-width="1"/>
+<text x="208" y="177" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#28558a" text-anchor="middle">2</text>
+<circle cx="252" cy="171" r="16" fill="#e1ebf7" stroke="none" stroke-width="1"/>
+<text x="252" y="177" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#28558a" text-anchor="middle">5</text>
+<circle cx="296" cy="171" r="16" fill="#e1ebf7" stroke="none" stroke-width="1"/>
+<text x="296" y="177" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#28558a" text-anchor="middle">2</text>
+<circle cx="340" cy="171" r="16" fill="#e1ebf7" stroke="none" stroke-width="1"/>
+<text x="340" y="177" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#28558a" text-anchor="middle">6</text>
+<text x="28" y="223" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#46616a" text-anchor="start">One flip</text>
+<circle cx="164" cy="217" r="16" fill="#fae7d9" stroke="none" stroke-width="1"/>
+<text x="164" y="223" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#a84025" text-anchor="middle">3</text>
+<circle cx="208" cy="217" r="16" fill="#e1ebf7" stroke="none" stroke-width="1"/>
+<text x="208" y="223" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#28558a" text-anchor="middle">2</text>
+<circle cx="252" cy="217" r="16" fill="#e1ebf7" stroke="none" stroke-width="1"/>
+<text x="252" y="223" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#28558a" text-anchor="middle">5</text>
+<circle cx="296" cy="217" r="16" fill="#e1ebf7" stroke="none" stroke-width="1"/>
+<text x="296" y="223" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#28558a" text-anchor="middle">2</text>
+<circle cx="340" cy="217" r="16" fill="#e1ebf7" stroke="none" stroke-width="1"/>
+<text x="340" y="223" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#28558a" text-anchor="middle">6</text>
+<text x="29" y="268" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="650" fill="#08685f" text-anchor="start">Illustrated vote at k = 5</text>
+<text x="29" y="295" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#46616a" text-anchor="start">Repeat with clean test labels in both arms.</text>
+<rect x="452" y="154" width="60" height="32" rx="5" fill="#dceee6" stroke="none"/>
+<text x="482" y="175" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="650" fill="#08685f" text-anchor="middle">seed 0</text>
+<polyline points="482.00,186.00 482.00,202.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="482.00,202.00 486.00,194.00 478.00,194.00" fill="#08685f"/>
+<rect x="525" y="154" width="60" height="32" rx="5" fill="#dceee6" stroke="none"/>
+<text x="555" y="175" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="650" fill="#08685f" text-anchor="middle">seed 1</text>
+<polyline points="555.00,186.00 555.00,202.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="555.00,202.00 559.00,194.00 551.00,194.00" fill="#08685f"/>
+<rect x="598" y="154" width="60" height="32" rx="5" fill="#dceee6" stroke="none"/>
+<text x="628" y="175" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="650" fill="#08685f" text-anchor="middle">seed 2</text>
+<polyline points="628.00,186.00 628.00,202.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="628.00,202.00 632.00,194.00 624.00,194.00" fill="#08685f"/>
+<rect x="671" y="154" width="60" height="32" rx="5" fill="#dceee6" stroke="none"/>
+<text x="701" y="175" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="650" fill="#08685f" text-anchor="middle">seed 3</text>
+<polyline points="701.00,186.00 701.00,202.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="701.00,202.00 705.00,194.00 697.00,194.00" fill="#08685f"/>
+<rect x="744" y="154" width="60" height="32" rx="5" fill="#dceee6" stroke="none"/>
+<text x="774" y="175" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="650" fill="#08685f" text-anchor="middle">seed 4</text>
+<polyline points="774.00,186.00 774.00,202.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="774.00,202.00 778.00,194.00 770.00,194.00" fill="#08685f"/>
+<rect x="452" y="204" width="352" height="49" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="628.0" y="233.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">Fit fresh weights for each seed</text>
+<text x="452" y="281" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#172d35" text-anchor="start">Select epoch by validation error.</text>
+<text x="452" y="304" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#46616a" text-anchor="start">Score its checkpoint on the test set.</text>
+</svg>
